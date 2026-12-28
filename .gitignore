@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+baseline.json
+activity_log.csv
